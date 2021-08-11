@@ -1,1 +1,1 @@
-Welcome to the weekly wiki!
+#### 1. [投稿流程说明](https://github.com/IDuxFE/weekly/wiki/%E6%8A%95%E7%A8%BF%E6%B5%81%E7%A8%8B%E8%AF%B4%E6%98%8E)
