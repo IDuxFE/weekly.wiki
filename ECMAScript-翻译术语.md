@@ -612,4 +612,4 @@
 </tbody>
 </table>
 
-> 参考
+> 参考链接：[掘金翻译计划](https://github.com/xitu/gold-miner/wiki)
